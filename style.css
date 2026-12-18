@@ -245,3 +245,249 @@ footer {
     padding: 18px;
   }
 }
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080811;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: #111121;
+  border-bottom: 1px solid #292943;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #53e5dc;
+}
+
+.status {
+  color: #8e8ea9;
+  font-size: 11px;
+}
+
+.status i {
+  display: inline-block;
+  background: #45ed9b;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.hero {
+  text-align: center;
+  margin: 35px 0;
+}
+
+.tag {
+  color: #53e5dc;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: #a77aff;
+}
+
+.hero p:last-child {
+  color: #9292aa;
+}
+
+.decks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.deck,
+.mixer {
+  background: #151526;
+  border: 1px solid #33334e;
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.deck-a {
+  border-top: 3px solid #a77aff;
+}
+
+.deck-b {
+  border-top: 3px solid #53e5dc;
+}
+
+.deck h2 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.deck h2 span {
+  color: #77778f;
+}
+
+.upload {
+  display: block;
+  background: #202039;
+  padding: 18px;
+  border: 1px dashed #656585;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.upload:hover {
+  border-color: #a77aff;
+}
+
+.upload small {
+  display: block;
+  margin-top: 7px;
+  color: #9999b0;
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+  min-width: 0;
+}
+
+.track strong {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.track small {
+  color: #9999b0;
+}
+
+.disc {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle, #33334b 0 3px, #11111d 4px 7px
+  );
+  color: #53e5dc;
+  font-size: 22px;
+}
+
+.progress {
+  height: 5px;
+  background: #30304a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress div {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #a77aff, #53e5dc);
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+button {
+  background: #292943;
+  color: white;
+  border: 1px solid #41415c;
+  border-radius: 9px;
+  padding: 12px 19px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #7653b8;
+}
+
+.deck label:not(.upload) {
+  display: flex;
+  justify-content: space-between;
+  color: #aaaac0;
+  font-size: 11px;
+  margin-top: 17px;
+}
+
+input[type=range] {
+  width: 100%;
+  accent-color: #a77aff;
+  cursor: pointer;
+}
+
+.mixer {
+  text-align: center;
+  padding: 30px;
+}
+
+.fader-labels {
+  display: flex;
+  justify-content: space-between;
+  color: #aaaac0;
+  font-size: 11px;
+  margin-top: 25px;
+}
+
+#mixValue {
+  color: #53e5dc;
+  font-weight: bold;
+}
+
+.transition {
+  background: linear-gradient(100deg, #9658ec, #36caca);
+  border: 0;
+  padding: 15px 24px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  color: #77778f;
+  padding: 30px;
+  font-size: 11px;
+}
+
+@media(max-width: 700px) {
+  .decks {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    padding: 18px;
+  }
+}
