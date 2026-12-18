@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIXSTUDIO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h2>♫ MIX<span>STUDIO</span></h2>
+  <p>YOUR MUSIC. YOUR MIX.</p>
+</header>
+
+<main>
+<h1>Make some <span>noise.</span></h1>
+<p>Ton propre studio DJ.</p>
+
+<div class="decks">
+  <section class="deck">
+    <h2>DECK A</h2>
+    <input type="file" id="fileA" accept="audio/*">
+    <p id="nameA">Aucune musique</p>
+    <audio id="audioA"></audio>
+    <button onclick="play('A')">▶ PLAY / PAUSE</button>
+    <button onclick="stop('A')">■ STOP</button>
+    <label>Volume A</label>
+    <input id="volA" type="range" min="0" max="100" value="80">
+    <label>Basses A</label>
+    <input id="bassA" type="range" min="-12" max="12" value="0">
+  </section>
+
+  <section class="deck">
+    <h2>DECK B</h2>
+    <input type="file" id="fileB" accept="audio/*">
+    <p id="nameB">Aucune musique</p>
+    <audio id="audioB"></audio>
+    <button onclick="play('B')">▶ PLAY / PAUSE</button>
+    <button onclick="stop('B')">■ STOP</button>
+    <label>Volume B</label>
+    <input id="volB" type="range" min="0" max="100" value="80">
+    <label>Basses B</label>
+    <input id="bassB" type="range" min="-12" max="12" value="0">
+  </section>
+</div>
+
+<section class="mixer">
+  <h2>🎚️ CROSSFADER</h2>
+  <div class="labels"><span>DECK A</span><span>DECK B</span></div>
+  <input id="cross" type="range" min="0" max="100" value="0">
+  <p id="mixValue">A 100% · B 0%</p>
+  <button class="transition" onclick="transition()">⚡ TRANSITION FLUIDE</button>
+  <button onclick="center()">CENTRER</button>
+  <button onclick="resetMix()">RESET</button>
+</section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
